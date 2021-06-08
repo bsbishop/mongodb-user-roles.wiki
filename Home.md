@@ -1,0 +1,1 @@
+This is an cross reference to make understanding the difference between MongoDB's User Roles a bit easier.
